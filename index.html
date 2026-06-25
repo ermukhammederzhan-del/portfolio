@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мое Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">Иван Иванов</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="btn-theme" aria-label="Переключить тему оформления">Сменить тему</button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section id="about" class="section">
+            <h1>Привет! Я начинающий веб-разработчик</h1>
+            <p>Добро пожаловать на мой сайт-портфолио. Я создаю современные, адаптивные и удобные веб-сайты. Этот проект разработан в рамках практического курса с использованием современных инструментов.</p>
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600" alt="Рабочее место программиста с открытым кодом на экране монитора" class="about-img">
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Мои Проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Проект 1: Сайт-визитка</h3>
+                    <p>Простая и элегантная посадочная страница, созданная на HTML и CSS с использованием адаптивной верстки.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Проект 2: Интерактивное приложение</h3>
+                    <p>Веб-приложение с динамическим изменением контента и обработкой событий на JavaScript.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <h2>Контакты</h2>
+            <p>Если вы хотите связаться со мной или обсудить проект, напишите мне:</p>
+            <p>Email: <a href="mailto:example@email.com">example@email.com</a></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Иван Иванов. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
